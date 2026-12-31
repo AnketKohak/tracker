@@ -47,7 +47,7 @@ Stay on the free **Spark** plan. Don't upgrade to Blaze, and there's nothing to 
    git push -u origin main
    ```
 3. In the repo, go to **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` / `(root)` → Save**.
-4. After about a minute your app is live at **https://YOUR-GITHUB-USERNAME.github.io/tracker/**
+4. After about a minute your app is live at **https://AnketKohak.github.io/tracker/**
 
 ## Step 3: Install it on your devices
 
